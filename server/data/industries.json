@@ -1,0 +1,29 @@
+{
+  "Healthcare": [
+    "HIPAA Compliance",
+    "Patient Data Security",
+    "Appointment Management",
+    "Medical Record Management"
+  ],
+
+  "FinTech": [
+    "Fraud Detection",
+    "KYC Verification",
+    "Payment Security",
+    "Regulatory Compliance"
+  ],
+
+  "Retail": [
+    "Inventory Management",
+    "Customer Retention",
+    "Omnichannel Experience",
+    "Demand Forecasting"
+  ],
+
+  "Technology": [
+    "Cloud Infrastructure",
+    "DevOps Automation",
+    "Scalability",
+    "Customer Support"
+  ]
+}
